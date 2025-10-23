@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Play Monster Survivors Online - Free Action Roguelite Game</title>
+    <meta name="description" content="Jump into Monster Survivors, a thrilling free-to-play online action roguelite game. Fight hordes of monsters, upgrade your skills, and see how long you can survive!">
+    <link rel="canonical" href="https://findmydeeplove.site/">
+
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 leading-relaxed">
+
+    <div class="container mx-auto max-w-5xl p-4 md:p-8">
+
+        <header class="text-center my-8 md:my-12">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 tracking-tight">
+                Monster Survivors
+            </h1>
+            
+            <p class="mt-4 text-xl md:text-2xl text-slate-600">
+                Survive the relentless onslaught in this thrilling action roguelite adventure!
+            </p>
+        </header>
+
+        <main>
+            <section id="game-player" class="mb-12">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 text-center md:text-left">
+                    Play Now: Free Online
+                </h2>
+                
+                <div class="aspect-video w-full overflow-hidden rounded-xl shadow-lg border border-slate-200 bg-black">
+                    <iframe 
+                        src="https://cloud.onlinegames.io/games/2025/unity/monster-survivors/index-og.html" 
+                        title="Monster Survivors Online Game" 
+                        class="w-full h-full" 
+                        frameborder="0" 
+                        scrolling="no" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </section>
+
+            <section id="about-game" class="bg-white rounded-xl shadow-md border border-slate-100 p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">
+                    About Monster Survivors
+                </h2>
+
+                <article class="prose prose-slate prose-lg max-w-none">
+                    <p>
+                        <strong>Monster Survivors</strong> is an intense, free-to-play browser game that pits you against endless waves of monstrous foes. Inspired by classic roguelite survival games, your goal is simple: <strong>survive as long as possible.</strong>
+                    </p>
+                    <p>
+                        Choose your hero, dash through hordes of enemies, and gather experience orbs to level up. With each level, you'll choose from a random arsenal of powerful upgrades and weapons. Combine different skills to create a unique and unstoppable build in every run.
+                    </p>
+                    
+                    <h3>How to Play</h3>
+                    <ul>
+                        <li><strong>Movement:</strong> Use <code>WASD</code> or the <code>Arrow Keys</code> to move your character.</li>
+                        <li><strong>Attacks:</strong> All attacks are automatic! Focus on dodging and strategic positioning.</li>
+                        <li><strong>Upgrades:</strong> Collect the gems dropped by enemies to fill your experience bar. When you level up, choose one of three random upgrades to enhance your power.</li>
+                    </ul>
+                    <p>
+                        How long can you withstand the horde? Jump in and find out!
+                    </p>
+                </article>
+            </section>
+
+        </main>
+
+        <footer class="text-center text-slate-500 mt-12 py-6 border-t border-slate-200">
+            <p>&copy; 2025 findmydeeplove.site. All rights reserved.</p>
+            <p class="text-sm mt-1">
+                Disclaimer: This site is a fan project providing access to the game. We are not affiliated with the official creators of Monster Survivors.
+            </p>
+        </footer>
+
+    </div> </body>
+</html>
